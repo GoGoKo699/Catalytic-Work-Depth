@@ -29,7 +29,7 @@ An intersite layer consists of gates between adjacent ring sites, with disjoint 
 The extracted work is the decrease in expected battery energy under cyclic control,
 
 ```math
-W=Np\Delta-\operatorname{Tr}(H_B\rho'_B).
+W=Np\Delta-\mathrm{Tr}(H_B\rho'_B).
 ```
 
 The Hamiltonian at the end is the same as at the start. The control unitary can exchange energy with the battery through the external drive. Full extraction is $`W=Np\Delta`$ and forces $`\rho'_B=|0\rangle\!\langle0|^{\otimes N}`$, since $`H_B`$ has a unique zero-energy eigenstate.

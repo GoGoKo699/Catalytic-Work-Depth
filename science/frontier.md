@@ -13,7 +13,7 @@ k=\left\lfloor\frac{L-1}{2d}\right\rfloor
 Any protocol that extracts all $`Np\Delta`$ of the work and returns its catalyst exactly satisfies
 
 ```math
-\dim C\ \ge\ 2^{Nk}\operatorname{rank}(\sigma_C).
+\dim C\ \ge\ 2^{Nk}\mathrm{rank}(\sigma_C).
 ```
 
 With $`m`$ catalyst qubits at every site this forces $`m\geq k`$. A pure catalyst attains equality with at most two extra layers of on-site SWAPs. Equivalently, the smallest horizontal depth at uniform budget $`m`$ is
@@ -34,12 +34,12 @@ Now run the same joint unitary with each input battery replaced by $`\tau^{\otim
 
 ### Rank bound
 
-For full work, every output battery qubit in the comparison run has reduced state $`|0\rangle\!\langle0|`$. A qubit with a pure marginal factors from the rest. All $`Nk`$ output battery qubits therefore factor in their ground state, and their joint state contributes a rank of one. The comparison input has rank $`2^{Nk}\operatorname{rank}(\sigma_C)`$. The joint circuit preserves rank, so that entire rank must fit in the output catalyst. This proves the stated bound. For $`k=0`$ the inequality reduces to $`\dim C\geq\operatorname{rank}(\sigma_C)`$, and the direct circuit achieves full work with no catalyst.
+For full work, every output battery qubit in the comparison run has reduced state $`|0\rangle\!\langle0|`$. A qubit with a pure marginal factors from the rest. All $`Nk`$ output battery qubits therefore factor in their ground state, and their joint state contributes a rank of one. The comparison input has rank $`2^{Nk}\mathrm{rank}(\sigma_C)`$. The joint circuit preserves rank, so that entire rank must fit in the output catalyst. This proves the stated bound. For $`k=0`$ the inequality reduces to $`\dim C\geq\mathrm{rank}(\sigma_C)`$, and the direct circuit achieves full work with no catalyst.
 
 The comparison also preserves the marginal of every catalyst site. A joint state is supported on the tensor product of the supports of its marginals, so the rank bound strengthens to
 
 ```math
-2^{Nk}\operatorname{rank}(\sigma_C)\ \leq\ \prod_x \operatorname{rank}(\sigma_{C_x})\ \leq\ \dim C.
+2^{Nk}\mathrm{rank}(\sigma_C)\ \leq\ \prod_x \mathrm{rank}(\sigma_{C_x})\ \leq\ \dim C.
 ```
 
 At zero horizontal depth one can repeat the comparison arbitrarily many times. The partial-work bound proved below then rules out positive extraction for any finite catalyst.
