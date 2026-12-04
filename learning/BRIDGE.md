@@ -1,6 +1,6 @@
 # From quantum entropy to catalytic work extraction
 
-**Educational anchor.** John Preskill, *Quantum Information*, Chapter 10, “Quantum Shannon Theory,” June 2025 draft. Read `10.2.1 around Eqs. (10.63)–(10.70) for unitary invariance, entropy bounds, subadditivity and mutual information. Read `10.2.5 around Eqs. (10.92)–(10.93) for Gibbs populations and free energy. [Author-hosted chapter](https://www.preskill.caltech.edu/ph219/chap10_6A_2025.pdf)
+**Educational anchor.** John Preskill, *Quantum Information*, Chapter 10, “Quantum Shannon Theory,” June 2025 draft. Read section 10.2.1 around Eqs. (10.63)–(10.70) for unitary invariance, entropy bounds, subadditivity and mutual information. Read section 10.2.5 around Eqs. (10.92)–(10.93) for Gibbs populations and free energy. [Author-hosted chapter](https://www.preskill.caltech.edu/ph219/chap10_6A_2025.pdf)
 
 ## Thermal locally, pure globally
 
