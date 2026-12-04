@@ -1,0 +1,21 @@
+# Catalytic Work Depth
+
+> Exact catalyst memory versus nearest-neighbor work-extraction depth for an odd-antipodal ring of locally thermal qubits.
+
+## Scientific reading
+
+- [Overview](README.md): question, result, routing and scope.
+- [Science map](science/README.md): order for reading the model, proofs and extensions.
+- [Battery and catalyst model](science/model.md): what is supplied, what counts as work, and what the circuit may do.
+- [Exact threshold and entropy bound](science/frontier.md): the Gibbs comparison over repeated uses, rank bound and partial extraction.
+- [Attaining schedule](science/circuit.md): the two counterpropagating matchings, stored intermediate states and return.
+- [Bandwidth and return error](science/robustness.md): intersite gate and per-bond bounds, preparation, entropy and spectral robustness.
+
+## Study and reproduce
+
+- [Learning guide](learning/README.md): educational anchor and bridge.
+- [Milestones](learning/MILESTONES.md): 30 project questions with references.
+- [Verification](verification/README.md): finite checks and their evidence boundary.
+- [Related work](references/RELATED_WORK.md): antecedents and the operational distinctions.
+
+The exact depth counts intersite layers on disjoint qubits, with on-site swaps separate. Work is the battery energy decrease under a cyclic drive. The native discharge is specialized to the known battery input.
